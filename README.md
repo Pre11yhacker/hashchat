@@ -13,7 +13,9 @@
 **hashChat** — терминальный чат для двух устройств с end-to-end шифрованием.  
 Общайтесь через собственный relay или напрямую по P2P — без обязательного VPS.
 
-[Возможности](#возможности) · [Установка](#установка) · [Быстрый старт](#быстрый-старт) · [Безопасность](#безопасность) · [Команды](#команды)
+[Возможности](#возможности) · [Установка](#установка) · [Быстрый старт](#быстрый-старт) · [Архитектура](#архитектура) · [Безопасность](#безопасность) · [Команды](#команды)
+
+<img src="assets/hashchat-quickstart.svg" alt="hashChat quick start: clone, launch, connect" width="100%" />
 
 </div>
 
@@ -32,6 +34,14 @@ hashChat позволяет двум пользователям создать �
 
 ## Возможности
 
+<div align="center">
+
+| **E2E encrypted** | **Relay + P2P** | **Terminal-native** | **No chat archive** |
+|:---:|:---:|:---:|:---:|
+| Private message payloads | Choose your route | TUI and plain mode | No app-managed history |
+
+</div>
+
 - End-to-end шифрование: **X25519**, **XChaCha20-Poly1305**, **BLAKE2b**.
 - Одноразовые коды приглашения с секретом комнаты.
 - Встроенный relay для быстрого запуска в локальной сети.
@@ -41,6 +51,12 @@ hashChat позволяет двум пользователям создать �
 - Полноэкранный TUI и построчный режим для скриптов.
 - Отпечаток ключа для дополнительной проверки собеседника.
 - Приложение не сохраняет историю чата и логи на диск.
+
+## Архитектура
+
+<img src="assets/hashchat-architecture.svg" alt="hashChat network architecture: relay mode and direct peer-to-peer mode" width="100%" />
+
+**Relay mode** подходит, когда важна стабильная маршрутизация или NAT не позволяет установить прямое соединение. **P2P mode** убирает relay из пути сообщений, но зависит от NAT и доступности UDP.
 
 ## Установка
 
@@ -215,6 +231,8 @@ hashchat.cmd --plain
 
 ## Безопасность
 
+<img src="assets/hashchat-encryption.svg" alt="End-to-end encryption lifecycle: sender, encryption, transport, decryption, recipient" width="100%" />
+
 hashChat использует криптографические примитивы из [Monocypher 4.0.2](https://monocypher.org/).
 
 | Назначение | Примитив |
@@ -259,6 +277,14 @@ test.cmd
 Скрипт собирает тестовый исполняемый файл с помощью MSVC и Monocypher. Для запуска тестов также необходима установленная C++ workload Visual Studio Build Tools.
 
 ## Структура репозитория
+
+```text
+assets/
+├── hashchat-architecture.svg   # схема сетевых режимов
+├── hashchat-encryption.svg     # путь сообщения и E2E
+└── hashchat-quickstart.svg     # быстрый старт
+```
+
 
 ~~~text
 hashchat/
