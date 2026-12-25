@@ -1,19 +1,8 @@
 <div align="center">
 
-<img src="assets/hashchat-mark.svg" alt="Символ hashChat" width="112" />
-
 # hashChat
 
 **Приватный терминальный чат для двух устройств**
-
-Сквозное шифрование · Relay или P2P · Без истории в приложении
-
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%2F11-6C63FF?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Monocypher](https://img.shields.io/badge/crypto-Monocypher-7C3AED?style=flat)](https://monocypher.org/)
-[![MIT](https://img.shields.io/badge/license-MIT-22C55E?style=flat)](LICENSE)
-
-Общайтесь через собственный relay или напрямую по P2P — без обязательного VPS.
 
 [Быстрый старт](#быстрый-старт) · [Установка](#установка) · [Режимы связи](#режимы-связи) · [Команды](#команды) · [Безопасность](#безопасность)
 
