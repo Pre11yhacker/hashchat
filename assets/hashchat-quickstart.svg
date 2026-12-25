@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#1B1230"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<rect width="1200" height="400" rx="26" fill="url(#bg)"/>
+<text x="56" y="62" fill="#A78BFA" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" letter-spacing="3">GET STARTED / 3 STEPS</text>
+<text x="56" y="104" fill="#F8FAFC" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="750">From source code to private chat.</text>
+<path d="M200 220H1000" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Inter,Segoe UI,sans-serif">
+<circle cx="200" cy="220" r="42" fill="#25164A" stroke="#A78BFA" stroke-width="2"/><text x="200" y="228" fill="#DDD6FE" font-size="24" font-weight="700" text-anchor="middle">01</text>
+<circle cx="600" cy="220" r="42" fill="#25164A" stroke="#A78BFA" stroke-width="2"/><text x="600" y="228" fill="#DDD6FE" font-size="24" font-weight="700" text-anchor="middle">02</text>
+<circle cx="1000" cy="220" r="42" fill="#083344" stroke="#22D3EE" stroke-width="2"/><text x="1000" y="228" fill="#CFFAFE" font-size="24" font-weight="700" text-anchor="middle">03</text>
+<text x="200" y="294" fill="#F8FAFC" font-size="18" font-weight="700" text-anchor="middle">Clone</text><text x="200" y="320" fill="#94A3B8" font-size="13" text-anchor="middle">Get the repository</text>
+<text x="600" y="294" fill="#F8FAFC" font-size="18" font-weight="700" text-anchor="middle">Launch</text><text x="600" y="320" fill="#94A3B8" font-size="13" text-anchor="middle">hashchat.cmd builds it</text>
+<text x="1000" y="294" fill="#F8FAFC" font-size="18" font-weight="700" text-anchor="middle">Connect</text><text x="1000" y="320" fill="#94A3B8" font-size="13" text-anchor="middle">Share an invite code</text>
+</g></svg>
