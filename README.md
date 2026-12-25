@@ -319,6 +319,4 @@ hashchat/
 
 **hashChat** · Built for private conversations.
 
-[GitHub Repository](https://github.com/Pre11yhacker/hashchat) · [Report an issue](https://github.com/Pre11yhacker/hashchat/issues)
-
 </div>
