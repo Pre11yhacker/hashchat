@@ -1,14 +1,16 @@
 
 <div align="center">
 
+<img src="assets/hashchat-mark.svg" alt="hashChat symbol" width="148" />
+
 # hashChat
 
 ### Private conversations. Direct connections. No chat history stored by the app.
 
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-6C63FF?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![Language](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Crypto](https://img.shields.io/badge/crypto-Monocypher-7C3AED?style=for-the-badge)](https://monocypher.org/)
-[![License](https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-6C63FF?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Language](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Crypto](https://img.shields.io/badge/crypto-Monocypher-7C3AED?style=flat)](https://monocypher.org/)
+[![License](https://img.shields.io/badge/license-MIT-22C55E?style=flat)](LICENSE)
 
 **hashChat** — терминальный чат для двух устройств с end-to-end шифрованием.  
 Общайтесь через собственный relay или напрямую по P2P — без обязательного VPS.
@@ -36,7 +38,7 @@ hashChat позволяет двум пользователям создать �
 
 <div align="center">
 
-| **E2E encrypted** | **Relay + P2P** | **Terminal-native** | **No chat archive** |
+| **E2E encryption** | **Relay + P2P** | **Terminal app** | **No chat archive** |
 |:---:|:---:|:---:|:---:|
 | Private message payloads | Choose your route | TUI and plain mode | No app-managed history |
 
